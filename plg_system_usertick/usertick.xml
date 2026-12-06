@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>plg_system_usertick</name>
+    <author>Usertick Ltd</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>Usertick Ltd</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>support@usertick.com</authorEmail>
+    <authorUrl>https://usertick.com</authorUrl>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_USERTICK_XML_DESCRIPTION</description>
+    <namespace path="src">Usertick\Plugin\System\Usertick</namespace>
+    <files>
+        <folder plugin="usertick">services</folder>
+        <folder>src</folder>
+        <folder>language</folder>
+    </files>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="site_id"
+                    type="text"
+                    label="PLG_SYSTEM_USERTICK_SITE_ID_LABEL"
+                    description="PLG_SYSTEM_USERTICK_SITE_ID_DESC"
+                    hint="123e4567-e89b-42d3-a456-426614174000"
+                    filter="string"
+                />
+            </fieldset>
+        </fields>
+    </config>
+    <updateservers>
+        <server type="extension" priority="1" name="Usertick">https://raw.githubusercontent.com/Usertick/joomla-plugin/main/updates/plg_system_usertick.xml</server>
+    </updateservers>
+</extension>

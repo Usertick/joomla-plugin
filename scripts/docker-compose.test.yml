@@ -1,0 +1,35 @@
+# A throwaway Joomla 5 for trying the plugin for real (scripts/e2e.sh). Nothing here is used in production.
+name: usertick-joomla-test
+
+services:
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_DATABASE: joomla
+      MARIADB_USER: joomla
+      MARIADB_PASSWORD: joomla
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      retries: 40
+
+  joomla:
+    image: joomla:${JOOMLA_IMAGE:-6-php8.3-apache}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8089:80"
+    environment:
+      JOOMLA_DB_HOST: db
+      JOOMLA_DB_USER: joomla
+      JOOMLA_DB_PASSWORD: joomla
+      JOOMLA_DB_NAME: joomla
+      JOOMLA_SITE_NAME: Usertick test
+      JOOMLA_ADMIN_USER: Admin
+      JOOMLA_ADMIN_USERNAME: admin
+      JOOMLA_ADMIN_PASSWORD: admin-pass-12345
+      JOOMLA_ADMIN_EMAIL: admin@usertick.test
+    volumes:
+      - ../dist:/plugin

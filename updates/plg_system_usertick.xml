@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Joomla update server of plg_system_usertick (the manifest's updateservers): Joomla reads it to offer new versions.
+     A release adds its version at the top, with the zip of its GitHub Release and the zip's SHA-512. -->
+<updates>
+    <update>
+        <name>System - Usertick</name>
+        <description>Shows your Usertick website surveys on every page of this site.</description>
+        <element>usertick</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <client>site</client>
+        <version>1.0.0</version>
+        <infourl title="Usertick">https://docs.usertick.com/installation</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://github.com/Usertick/joomla-plugin/releases/download/v1.0.0/plg_system_usertick-1.0.0.zip</downloadurl>
+        </downloads>
+        <sha512>8bbb17b5dd247891fb4fcc598c982b801fdcba161b3e032df4b649f73673a9910046fe8ef9d068a0f6a189913d0a754317f350ff1c4ef258d954b0ef0b4cde4e</sha512>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <maintainer>Usertick Ltd</maintainer>
+        <maintainerurl>https://usertick.com</maintainerurl>
+        <targetplatform name="joomla" version="(5|6)\..*"/>
+        <php_minimum>8.1</php_minimum>
+    </update>
+</updates>
