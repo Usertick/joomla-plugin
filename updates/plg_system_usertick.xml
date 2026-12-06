@@ -3,7 +3,28 @@
      A release adds its version at the top, with the zip of its GitHub Release and the zip's SHA-512. -->
 <updates>
     <update>
-        <name>System - Usertick</name>
+        <name>Usertick</name>
+        <description>Shows your Usertick website surveys on every page of this site.</description>
+        <element>usertick</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <client>site</client>
+        <version>1.0.1</version>
+        <infourl title="Usertick">https://docs.usertick.com/installation</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://github.com/Usertick/joomla-plugin/releases/download/v1.0.1/plg_system_usertick-1.0.1.zip</downloadurl>
+        </downloads>
+        <sha512>2a920fb7b933669ede8683c42f61428bf3750a67f5932a0240fca23f77bd85187eace2b67e58c3aab3276735546d6ac5862e211dc5799a32646fdc7173679b18</sha512>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <maintainer>Usertick Ltd</maintainer>
+        <maintainerurl>https://usertick.com</maintainerurl>
+        <targetplatform name="joomla" version="(5|6)\..*"/>
+        <php_minimum>8.1</php_minimum>
+    </update>
+    <update>
+        <name>Usertick</name>
         <description>Shows your Usertick website surveys on every page of this site.</description>
         <element>usertick</element>
         <type>plugin</type>

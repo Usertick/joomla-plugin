@@ -7,7 +7,7 @@
     <license>GNU General Public License version 2 or later</license>
     <authorEmail>support@usertick.com</authorEmail>
     <authorUrl>https://usertick.com</authorUrl>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <description>PLG_SYSTEM_USERTICK_XML_DESCRIPTION</description>
     <namespace path="src">Usertick\Plugin\System\Usertick</namespace>
     <files>
