@@ -1,6 +1,6 @@
 # Usertick for Joomla
 
-The Joomla system plugin `plg_system_usertick` ("Usertick"): with a site ID saved in its options (or the whole
+The Joomla system plugin `plg_system_usertick` ("System - Usertick", the name the Joomla Extensions Directory asks for: `{Type} - {Extension Name}`): with a site ID saved in its options (or the whole
 install code, from which it reads the ID), it adds the site's Usertick file, `https://cdn.usertick.com/s/<site ID>.js`,
 async to the head of every front-end page. Administrator pages never load it. Joomla 5 and 6.
 
@@ -13,7 +13,7 @@ The plugin as shipped is the `plg_system_usertick/` folder.
 docker run --rm -v "$PWD:/app" -w /app php:8.3-cli sh -c 'curl -sSL -o /tmp/phpunit.phar https://phar.phpunit.de/phpunit-11.phar && php /tmp/phpunit.phar tests/SiteIdTest.php'
 
 # in a real Joomla 6 (JOOMLA_IMAGE=5-php8.3-apache for Joomla 5)
-node scripts/zipdir.mjs plg_system_usertick dist/plg_system_usertick-1.0.0.zip
+node scripts/zipdir.mjs plg_system_usertick dist/plg_system_usertick-1.0.2.zip
 docker compose -f scripts/docker-compose.test.yml up -d
 bash scripts/e2e.sh
 docker compose -f scripts/docker-compose.test.yml down -v
