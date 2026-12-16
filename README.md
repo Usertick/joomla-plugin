@@ -4,7 +4,9 @@ The Joomla system plugin `plg_system_usertick` ("System - Usertick", the name th
 install code, from which it reads the ID), it adds the site's Usertick file, `https://cdn.usertick.com/s/<site ID>.js`,
 async to the head of every front-end page. Administrator pages never load it. Joomla 5 and 6.
 
-The plugin as shipped is the `plg_system_usertick/` folder.
+The plugin as shipped is the `plg_system_usertick/` folder. It is listed in the Joomla Extensions Directory since
+December 16, 2026: https://extensions.joomla.org/extension/contacts-and-feedback/surveys/usertick/ (the install steps:
+https://docs.usertick.com/installation?platform=joomla).
 
 ## Test
 
