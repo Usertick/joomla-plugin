@@ -6,7 +6,7 @@ async to the head of every front-end page. Administrator pages never load it. Jo
 
 The plugin as shipped is the `plg_system_usertick/` folder. It is listed in the Joomla Extensions Directory since
 December 16, 2026: https://extensions.joomla.org/extension/contacts-and-feedback/surveys/usertick/ (the install steps:
-https://docs.usertick.com/installation?platform=joomla).
+https://docs.usertick.com/installation/joomla).
 
 ## Test
 
