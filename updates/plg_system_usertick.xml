@@ -9,6 +9,27 @@
         <type>plugin</type>
         <folder>system</folder>
         <client>site</client>
+        <version>1.0.3</version>
+        <infourl title="Usertick">https://docs.usertick.com/installation/joomla</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://github.com/Usertick/joomla-plugin/releases/download/v1.0.3/plg_system_usertick-1.0.3.zip</downloadurl>
+        </downloads>
+        <sha512>77a2e502c6bf01f1e75254038be177abf892a27de575ad3d2d3f7556352fce2be18f2dc922412956427024e9baea624262e9dd1ddb4dbec3fe9a08b982a196e3</sha512>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <maintainer>Usertick Ltd</maintainer>
+        <maintainerurl>https://usertick.com</maintainerurl>
+        <targetplatform name="joomla" version="(5|6)\..*"/>
+        <php_minimum>8.1</php_minimum>
+    </update>
+    <update>
+        <name>System - Usertick</name>
+        <description>Shows your Usertick website surveys on every page of this site.</description>
+        <element>usertick</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <client>site</client>
         <version>1.0.2</version>
         <infourl title="Usertick">https://docs.usertick.com/installation/joomla</infourl>
         <downloads>
